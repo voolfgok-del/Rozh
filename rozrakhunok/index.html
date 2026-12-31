@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Спільний рахунок</title>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header>
+<input id="title" placeholder="Назва рахунку" aria-label="Назва рахунку">
+<div id="status" role="status">Завантаження…</div>
+</header>
+
+<section class="summary">
+<div id="each"></div>
+<div id="total"></div>
+<div id="sum"></div>
+<label>Людей<input id="count" type="number" inputmode="numeric" min="0" max="100" placeholder="0"></label>
+</section>
+
+<div class="grid">
+<div>
+<section>
+<h2>Витрати</h2>
+<div id="items"></div>
+<div class="edit new">
+<input id="note" placeholder="За що (необов’язково)" aria-label="За що">
+<input id="amount" type="number" inputmode="decimal" min="0" placeholder="Сума, грн" aria-label="Сума, грн">
+</div>
+<button id="addsum" class="edit main wide">Додати суму</button>
+</section>
+<section>
+<h2>Хто скільки винен</h2>
+<div id="people"></div>
+<button id="add" class="edit wide">Додати людину</button>
+</section>
+</div>
+<div>
+<section>
+<h2>Картка для переказу</h2>
+<div class="bank">
+<input id="card" inputmode="numeric" placeholder="0000 0000 0000 0000" aria-label="Номер картки">
+<input id="holder" placeholder="Ім’я отримувача" aria-label="Отримувач">
+</div>
+<button id="copy" class="main wide">Скопіювати номер</button>
+</section>
+<section>
+<h2>Фото чеків</h2>
+<div id="photos"></div>
+<label class="btn edit wide">Додати фото чека<input id="file" type="file" accept="image/*" multiple hidden></label>
+</section>
+</div>
+</div>
+</main>
+<div id="zoom" hidden><img alt="Чек"></div>
+<script src="db.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
